@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login</title>
+  <style>
+    body {
+      background-color: #1e1d2b;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #ffffff;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    .login-container {
+      max-width: 500px;
+      width: 100%;
+      padding: 30px;
+      background-color: #1e1d2b;
+    }
+
+    .login-container h2 {
+      color: #ffa500;
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .login-container hr {
+      border: 1px solid #ffa500;
+      margin-bottom: 20px;
+    }
+
+    .login-container p {
+      color: #ccc;
+      margin-bottom: 30px;
+    }
+
+    .login-form input {
+      width: 100%;
+      padding: 14px;
+      margin-bottom: 20px;
+      border: none;
+      border-radius: 5px;
+      background-color: #2e2c3a;
+      color: #fff;
+      font-size: 16px;
+    }
+
+    .login-form button {
+      width: 100%;
+      padding: 14px;
+      background-color: #ffa500;
+      color: #1e1d2b;
+      border: none;
+      border-radius: 5px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .login-form button:hover {
+      background-color: #ff8c00;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-container">
+    <h2>Log In</h2>
+    <hr />
+    <p>Please enter your username and password to access your account.</p>
+    <form class="login-form" id="loginForm">
+      <input type="text" name="username" placeholder="Username" required />
+      <input type="password" name="password" placeholder="Password" required />
+      <button type="submit">Log In</button>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const username = this.username.value.trim();
+      const password = this.password.value.trim();
+
+      if (username && password) {
+        window.location.href = "home.html";
+      } else {
+        alert("Please enter both username and password.");
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CodeNexus</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&display=swap" rel="stylesheet" />
+
+
+  <link rel="stylesheet" href="style2.css" />
+
+</head>
+<body>
+<script>
+  document.getElementById("searchBtn").addEventListener("click", function () {
+    const query = document.getElementById("searchInput").value.trim();
+
+    if (query !== "") {
+      document.querySelector(".results").style.display = "block";
+      console.log("Searching for:", query);
+
+    }
+  });
+</script>
+
+  <header class="header">
+
+    <div class="logo">CodeNexus</div>
+    <nav class="nav">
+      <a href="#" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html" class="login-btn">Log in</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        
+        <div class="hero-image">
+          <img
+            src="https://img.freepik.com/free-vector/hand-drawn-web-developers_23-2148819604.jpg?t=st=1748181037~exp=1748184637~hmac=5259b081759c255fcbf4107b01e11b6c1cc77eb9bfac5df4cbd8852a469c13bd&w=1380"
+            alt="Code illustration"
+          />
+        </div>
+
+        <div class="hero-text">
+          <h1>Discover Programming Resources</h1>
+          <p class="subtext">Search the best tutorials, guides, and videos in your preferred language.</p>
+
+          <div class="search-bar">
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="e.g., Python, JavaScript"
+            />
+            <button id="searchBtn">Search</button>
+          </div>
+        </div>
+      </div>
+    </section>
+      <section class="results">
+        <div id="googleResults" class="results-section">
+          <h3>Google Search Results</h3>
+          <br>
+          <ul id="googleList">
+  <li>
+    <a href="https://www.w3schools.com/" target="_blank">
+      W3Schools – Learn to Code
+    </a>
+    <p>HTML, CSS, JavaScript, Python, SQL, and more — beginner-friendly tutorials.</p>
+  </li>
+  <li>
+    <a href="https://www.geeksforgeeks.org/" target="_blank">
+      GeeksforGeeks Programming Knowledge Hub
+    </a>
+    <p>Articles, coding problems, and interview prep for all levels.</p>
+  </li>
+  <li>
+    <a href="https://www.freecodecamp.org/" target="_blank">
+      freeCodeCamp Learn to Code for Free
+    </a>
+    <p>Full curriculum with projects and certifications in web dev, data, and more.</p>
+  </li>
+  <li>
+    <a href="https://leetcode.com/" target="_blank">
+      LeetCode Coding Challenges and Interview Prep
+    </a>
+    <p>Practice data structures, algorithms, and get ready for tech interviews.</p>
+  </li>
+  <li>
+    <a href="https://www.codechef.com/" target="_blank">
+      CodeChef Competitive Programming Platform
+    </a>
+    <p>Participate in coding contests and improve problem-solving skills.</p>
+  </li>
+  <li>
+    <a href="https://codeforces.com/" target="_blank">
+      Codeforces Programming Contests
+    </a>
+    <p>Challenge yourself with rated contests and practice problems.</p>
+  </li>
+</ul>
+
+        </div>
+
+        <div id="youtubeResults" class="results-section">
+          <h3>YouTube Videos</h3>
+          <br>
+          <div id="youtubeResults" class="results-section">
+  <ul id="youtubeList">
+    <li>
+      <a href="https://www.youtube.com/watch?v=gfDE2a7MKjA" target="_blank">
+        <strong>Python Tutorial for Beginners — Apna College</strong><br />
+        <img src="https://img.youtube.com/vi/gfDE2a7MKjA/default.jpg" alt="Python Thumbnail" />
+      </a>
+    </li>
+    <li>
+      <a href="https://www.youtube.com/watch?v=SBmSRK3feww" target="_blank">
+        <strong>JavaScript Full Course — Apna College</strong><br />
+        <img src="https://img.youtube.com/vi/SBmSRK3feww/default.jpg" alt="JavaScript Thumbnail" />
+      </a>
+    </li>
+    <li>
+      <a href="https://www.youtube.com/watch?v=ZSPZob_1TOk" target="_blank">
+        <strong>C++ Full Course — Apna College</strong><br />
+        <img src="https://img.youtube.com/vi/ZSPZob_1TOk/default.jpg" alt="C++ Thumbnail" />
+      </a>
+    </li>
+    <li>
+      <a href="https://www.youtube.com/watch?v=7wnove7K-ZQ" target="_blank">
+        <strong>Java Full Course — Apna College</strong><br />
+        <img src="https://img.youtube.com/vi/7wnove7K-ZQ/default.jpg" alt="Java Thumbnail" />
+      </a>
+    </li>
+  </ul>
+    </li>
+  </ul>
+</div>
+
+        </div>
+      </section>
+  </main>
+  <footer>
+    <p>© 2025 Uzair Masood. All rights reserved.</p>
+  </footer>
+</body>
+</html>
